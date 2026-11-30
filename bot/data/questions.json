@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "kana_001",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 あ 」",
+    "reading": "あ = a",
+    "options": ["a", "i", "u", "o"],
+    "correct_index": 0,
+    "explanation": "「あ」 — Hiragana alifbosining birinchi unli belgisi bo'lib, 'a' deb o'qiladi."
+  },
+  {
+    "id": "kana_002",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 き 」",
+    "reading": "き = ki",
+    "options": ["ka", "ki", "ku", "ke"],
+    "correct_index": 1,
+    "explanation": "「き」 (ki) — K-qatoridagi ikkinchi bo'g'in. Masalan: きもの (kimono)."
+  },
+  {
+    "id": "kana_003",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 し 」",
+    "reading": "し = shi",
+    "options": ["sa", "shi", "su", "chi"],
+    "correct_index": 1,
+    "explanation": "「し」 — 'shi' deb o'qiladi (yapon tilida 'si' tovushi yo'q). Masalan: すし (sushi)."
+  },
+  {
+    "id": "kana_004",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 つ 」",
+    "reading": "つ = tsu",
+    "options": ["su", "chi", "tsu", "te"],
+    "correct_index": 2,
+    "explanation": "「つ」 — 'tsu' deb o'qiladi. Masalan: つくえ (tsukue — stol)."
+  },
+  {
+    "id": "kana_005",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 ね 」",
+    "reading": "ね = ne",
+    "options": ["nu", "ne", "re", "wa"],
+    "correct_index": 1,
+    "explanation": "「ね」 — 'ne' (pastida halqachasi bor). Masalan: ねこ (neko — mushuk)."
+  },
+  {
+    "id": "kana_006",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 ふ 」",
+    "reading": "ふ = fu",
+    "options": ["ha", "hi", "fu", "ho"],
+    "correct_index": 2,
+    "explanation": "「ふ」 — 'fu' (yumshoq 'f' va 'h' oralig'i). Masalan: ふじさん (Fujisan)."
+  },
+  {
+    "id": "kana_007",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 め 」",
+    "reading": "め = me",
+    "options": ["nu", "me", "ma", "no"],
+    "correct_index": 1,
+    "explanation": "「め」 — 'me' (halqachasi yo'q, ぬ (nu) dan farq qiladi). Masalan: め (me — ko'z)."
+  },
+  {
+    "id": "kana_008",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 ゆ 」",
+    "reading": "ゆ = yu",
+    "options": ["ya", "yu", "yo", "wa"],
+    "correct_index": 1,
+    "explanation": "「ゆ」 — 'yu' deb o'qiladi. Masalan: ゆき (yuki — qor)."
+  },
+  {
+    "id": "kana_009",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 れ 」",
+    "reading": "れ = re",
+    "options": ["wa", "ne", "re", "ro"],
+    "correct_index": 2,
+    "explanation": "「れ」 — 're' (o'ng tomonga ochilib tugaydi). Masalan: れきし (rekishi — tarix)."
+  },
+  {
+    "id": "kana_010",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana belgisi qanday o'qiladi?\n\n「 ん 」",
+    "reading": "ん = n",
+    "options": ["ra", "so", "n", "wa"],
+    "correct_index": 2,
+    "explanation": "「ん」 — yagona mustaqil undosh tovush ('n'). So'z oxirida yoki o'rtasida keladi."
+  },
+  {
+    "id": "kana_011",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana so'zi qanday o'qiladi?\n\n「 さくら 」",
+    "reading": "さくら = sakura",
+    "options": ["sakura", "sakana", "sarada", "samui"],
+    "correct_index": 0,
+    "explanation": "さ (sa) + く (ku) + ら (ra) = sakura (yapon gilos guli)."
+  },
+  {
+    "id": "kana_012",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana so'zi qanday o'qiladi?\n\n「 ともだち 」",
+    "reading": "ともだち = tomodachi",
+    "options": ["tomodachi", "tokidoki", "tabemono", "toshokan"],
+    "correct_index": 0,
+    "explanation": "と (to) + も (mo) + だ (da) + ち (chi) = tomodachi (do'st)."
+  },
+  {
+    "id": "kana_013",
+    "level": "kana",
+    "category": "kana",
+    "question": "Dakuten (゛) bilan yozilgan 「 が 」 qanday o'qiladi?",
+    "reading": "が = ga",
+    "options": ["ka", "ga", "za", "da"],
+    "correct_index": 1,
+    "explanation": "か (ka) ga dakuten (゛) qo'shilsa, jarangli が (ga) hosil bo'ladi."
+  },
+  {
+    "id": "kana_014",
+    "level": "kana",
+    "category": "kana",
+    "question": "Handakuten (゜) bilan yozilgan 「 ぱ 」 qanday o'qiladi?",
+    "reading": "ぱ = pa",
+    "options": ["ha", "ba", "pa", "ma"],
+    "correct_index": 2,
+    "explanation": "は (ha) ga kichik doira (゜) qo'shilsa, ぱ (pa) tovushi hosil bo'ladi."
+  },
+  {
+    "id": "kana_015",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi birikma qanday o'qiladi?\n\n「 きょう 」",
+    "reading": "きょう = kyou",
+    "options": ["kiyo", "kyou", "koyou", "chou"],
+    "correct_index": 1,
+    "explanation": "き + kichik ょ = きょ (kyo), keyin う cho'ziq unli: kyou (bugun)."
+  },
+  {
+    "id": "kana_016",
+    "level": "kana",
+    "category": "kana",
+    "question": "So'zdagi kichik 「っ」 (sokuon) nimani bildiradi?\n\nMasalan: 「 きって 」",
+    "reading": "きって = kitte",
+    "options": ["Cho'ziq unlini", "Keyingi undoshni ikkilantirishni", "So'z urg'usini", "Savol ohangini"],
+    "correct_index": 1,
+    "explanation": "Kichik っ keyingi undoshni ikkilantiradi: きって = kitte (pochta markasi)."
+  },
+  {
+    "id": "kana_017",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ア 」",
+    "reading": "ア = a",
+    "options": ["a", "e", "o", "ma"],
+    "correct_index": 0,
+    "explanation": "「ア」 — Katakana alifbosidagi 'a' unlisi. Masalan: アメリカ (Amerika)."
+  },
+  {
+    "id": "kana_018",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 シ 」",
+    "reading": "シ = shi",
+    "options": ["shi", "tsu", "so", "n"],
+    "correct_index": 0,
+    "explanation": "「シ」 (shi) — chiziqlari yotiqroq bo'lib, pastdan yuqoriga yo'nalgan."
+  },
+  {
+    "id": "kana_019",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ツ 」",
+    "reading": "ツ = tsu",
+    "options": ["shi", "tsu", "so", "n"],
+    "correct_index": 1,
+    "explanation": "「ツ」 (tsu) — ikkita qisqa chizig'i tikroq va yuqoridan pastga chiziladi."
+  },
+  {
+    "id": "kana_020",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ソ 」",
+    "reading": "ソ = so",
+    "options": ["n", "so", "ri", "shi"],
+    "correct_index": 1,
+    "explanation": "「ソ」 (so) — nuqtasi tikroq va uzun chizig'i yuqoridan pastga tushadi."
+  },
+  {
+    "id": "kana_021",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ン 」",
+    "reading": "ン = n",
+    "options": ["so", "n", "shi", "no"],
+    "correct_index": 1,
+    "explanation": "「ン」 (n) — uzun chizig'i pastdan yuqoriga ko'tariladi."
+  },
+  {
+    "id": "kana_022",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ク 」",
+    "reading": "ク = ku",
+    "options": ["ke", "ku", "ta", "wa"],
+    "correct_index": 1,
+    "explanation": "「ク」 (ku) — ikki chiziqdan iborat. Masalan: クラス (kurasu — sinf)."
+  },
+  {
+    "id": "kana_023",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 タ 」",
+    "reading": "タ = ta",
+    "options": ["ku", "nu", "ta", "ke"],
+    "correct_index": 2,
+    "explanation": "「タ」 (ta) — ク belgisining ichida qo'shimcha chiziqcha bor. Masalan: タクシー (takushii)."
+  },
+  {
+    "id": "kana_024",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana belgisi qanday o'qiladi?\n\n「 ヌ 」",
+    "reading": "ヌ = nu",
+    "options": ["me", "nu", "su", "na"],
+    "correct_index": 1,
+    "explanation": "「ヌ」 (nu) — ス (su) ga o'xshaydi, lekin o'rtasidan kesib o'tuvchi chizig'i bor."
+  },
+  {
+    "id": "kana_025",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana so'zi nimani anglatadi?\n\n「 コーヒー 」",
+    "reading": "コーヒー = koohii",
+    "options": ["Choy", "Qahva (Kofe)", "Sharbat", "Sut"],
+    "correct_index": 1,
+    "explanation": "コーヒー (koohii) — inglizcha 'coffee' so'zidan olingan, 'qahva' degani."
+  },
+  {
+    "id": "kana_026",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana so'zi nimani anglatadi?\n\n「 テレビ 」",
+    "reading": "テレビ = terebi",
+    "options": ["Telefon", "Televizor", "Kompyuter", "Radio"],
+    "correct_index": 1,
+    "explanation": "テレビ (terebi) — 'television' (televizor) so'zining qisqartirilgan shakli."
+  },
+  {
+    "id": "kana_027",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana so'zi nimani anglatadi?\n\n「 パソコン 」",
+    "reading": "パソコン = pasokon",
+    "options": ["Pasport", "Kompyuter (PC)", "Non", "Kamera"],
+    "correct_index": 1,
+    "explanation": "パソコン (pasokon) — 'Personal Computer' (shaxsiy kompyuter) qisqartmasi."
+  },
+  {
+    "id": "kana_028",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Katakana so'zi nimani anglatadi?\n\n「 レストラン 」",
+    "reading": "レストラン = resutoran",
+    "options": ["Mehmonxona", "Restoran", "Do'kon", "Aeroport"],
+    "correct_index": 1,
+    "explanation": "レストラン (resutoran) — 'restaurant' (restoran) so'zining katakana shakli."
+  },
+  {
+    "id": "kana_029",
+    "level": "kana",
+    "category": "kana",
+    "question": "Quyidagi Hiragana so'zi qanday o'qiladi?\n\n「 おいしい 」",
+    "reading": "おいしい = oishii",
+    "options": ["oishii", "ookii", "osoi", "omoi"],
+    "correct_index": 0,
+    "explanation": "お (o) + い (i) + し (shi) + い (i) = oishii (mazali)."
+  },
+  {
+    "id": "kana_030",
+    "level": "kana",
+    "category": "kana",
+    "question": "Katakana so'zlaridagi 「ー」 belgisi nimani bildiradi?",
+    "reading": "ー (Chouonpu)",
+    "options": ["Nuqta", "Oldingi unlini cho'zish", "Undoshni ikkilantirish", "Pauza"],
+    "correct_index": 1,
+    "explanation": "「ー」 cho'ziq unli belgisi bo'lib, oldingi unli tovushni cho'zib o'qishni bildiradi."
+  },
+
+  {
+    "id": "n5_001",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 がくせい 」 so'zining ma'nosi nima?",
+    "reading": "がくせい (gakusei)",
+    "options": ["O'qituvchi", "Talaba / O'quvchi", "Shifokor", "Muhandis"],
+    "correct_index": 1,
+    "explanation": "がくせい (gakusei) — talaba yoki o'quvchi. O'qituvchi esa せんせい (sensei)."
+  },
+  {
+    "id": "n5_002",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 としょかん 」 so'zining ma'nosi nima?",
+    "reading": "としょかん (toshokan)",
+    "options": ["Kutubxona", "Kasalxona", "Muzey", "Pochta"],
+    "correct_index": 0,
+    "explanation": "としょかん (toshokan) — kutubxona."
+  },
+  {
+    "id": "n5_003",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 たかい 」 sifatining ma'nosini toping.",
+    "reading": "たかい (takai)",
+    "options": ["Arzon / Past", "Baland / Qimmat", "Katta / Keng", "Yangi / Toza"],
+    "correct_index": 1,
+    "explanation": "たかい (takai) ikki ma'noga ega: 'baland' va 'qimmat'."
+  },
+  {
+    "id": "n5_004",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 あした 」 qaysi kunni bildiradi?",
+    "reading": "あした (ashita)",
+    "options": ["Kecha", "Bugun", "Ertaga", "Indinga"],
+    "correct_index": 2,
+    "explanation": "あした (ashita) — ertaga. Kecha = きのう (kinou), Bugun = きょう (kyou)."
+  },
+  {
+    "id": "n5_005",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 のみます 」 fe'lining ma'nosi nima?",
+    "reading": "のみます (nomimasu)",
+    "options": ["Yeymoq", "Ichmoq", "Uxlamoq", "O'qimoq"],
+    "correct_index": 1,
+    "explanation": "のみます (nomimasu) — ichmoq. Masalan: みずを のみます (suv ichaman)."
+  },
+  {
+    "id": "n5_006",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 しずか（な） 」 so'zining ma'nosi nima?",
+    "reading": "しずか (shizuka)",
+    "options": ["Shovqinli", "Tinch / Sokin", "Band", "G'amgin"],
+    "correct_index": 1,
+    "explanation": "しずか (shizuka) — tinch, sokin (な-sifat)."
+  },
+  {
+    "id": "n5_007",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "Yapon tilida 'dushanba' qanday aytiladi?",
+    "reading": "げつようび (getsuyoubi)",
+    "options": ["にちようび", "げつようび", "かようび", "すいようび"],
+    "correct_index": 1,
+    "explanation": "げつようび (getsuyoubi) — dushanba. にちようび (nichiyoubi) = yakshanba."
+  },
+  {
+    "id": "n5_008",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 つくえ 」 so'zining ma'nosi nima?",
+    "reading": "つくえ (tsukue)",
+    "options": ["Stul", "Stol (parta)", "Deraza", "Eshik"],
+    "correct_index": 1,
+    "explanation": "つくえ (tsukue) — yozuv stoli, parta. Stul = いす (isu)."
+  },
+  {
+    "id": "n5_009",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 あたらしい 」 so'zining teskari ma'nosi (antonimi) qaysi?",
+    "reading": "あたらしい (atarashii) ↔ ふるい (furui)",
+    "options": ["おおきい", "ふるい", "ちいさい", "はやい"],
+    "correct_index": 1,
+    "explanation": "あたらしい (atarashii — yangi) ning antonimi ふるい (furui — eski)."
+  },
+  {
+    "id": "n5_010",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 ちち 」 kimni bildiradi?",
+    "reading": "ちち (chichi)",
+    "options": ["O'z otam", "O'z onam", "Akam", "Buvam"],
+    "correct_index": 0,
+    "explanation": "ちち (chichi) — o'z otam (boshqalarga gapirganda). Birovning otasi = おとうさん (otousan)."
+  },
+  {
+    "id": "n5_011",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 あつい 」 (issiq) ning antonimi qaysi?",
+    "reading": "あつい (atsui) ↔ さむい (samui)",
+    "options": ["すずしい", "さむい", "あたたかい", "つめたい"],
+    "correct_index": 1,
+    "explanation": "Ob-havo uchun: あつい (atsui — issiq) ↔ さむい (samui — sovuq)."
+  },
+  {
+    "id": "n5_012",
+    "level": "N5",
+    "category": "vocabulary",
+    "question": "「 でんしゃ 」 nimani bildiradi?",
+    "reading": "でんしゃ (densha)",
+    "options": ["Avtobus", "Velosiped", "Elektropoyezd", "Samolyot"],
+    "correct_index": 2,
+    "explanation": "でんしゃ (densha) — poyezd / elektropoyezd."
+  },
+  {
+    "id": "n5_013",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 おはようございます 」 iborasi qachon aytiladi?",
+    "reading": "Ohayou gozaimasu",
+    "options": ["Ertalab (Xayrli tong)", "Kechqurun (Xayrli kech)", "Uxlashdan oldin", "Ovqatdan keyin"],
+    "correct_index": 0,
+    "explanation": "おはようございます (ohayou gozaimasu) — ertalab muloyim salomlashish ('Xayrli tong')."
+  },
+  {
+    "id": "n5_014",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 ありがとうございます 」 iborasining ma'nosi nima?",
+    "reading": "Arigatou gozaimasu",
+    "options": ["Kechirasiz", "Katta rahmat", "Xayr, ko'rishguncha", "Marhamat"],
+    "correct_index": 1,
+    "explanation": "ありがとうございます (arigatou gozaimasu) — muloyim minnatdorchilik ('Katta rahmat')."
+  },
+  {
+    "id": "n5_015",
+    "level": "N5",
+    "category": "phrases",
+    "question": "Yapon tilida 'Tanishganimdan xursandman' qanday aytiladi?",
+    "reading": "Hajimemashite",
+    "options": ["すみません", "はじめまして", "おやすみなさい", "さようなら"],
+    "correct_index": 1,
+    "explanation": "はじめまして (hajimemashite) — birinchi marta tanishganda aytiladigan ibora."
+  },
+  {
+    "id": "n5_016",
+    "level": "N5",
+    "category": "phrases",
+    "question": "Ovqatlanishni boshlashdan oldin yaponlar nima deyishadi?\n\n「 いただきます 」",
+    "reading": "Itadakimasu",
+    "options": ["Ovqat mazali ekan", "Minaddorlik bilan qabul qilaman (Yoqimli ishtaha)", "Rahmat, to'ydim", "Yana bering"],
+    "correct_index": 1,
+    "explanation": "いただきます (itadakimasu) — ovqat yeyishdan oldin aytiladigan an'anaviy ibora."
+  },
+  {
+    "id": "n5_017",
+    "level": "N5",
+    "category": "phrases",
+    "question": "Ovqatlanib bo'lgandan keyin qaysi ibora aytiladi?",
+    "reading": "Gochisousama deshita",
+    "options": ["いただきます", "ごちそうさまでした", "おつかれさまです", "いってきます"],
+    "correct_index": 1,
+    "explanation": "ごちそうさまでした (gochisousama deshita) — ovqat uchun rahmat aytish iborasi."
+  },
+  {
+    "id": "n5_018",
+    "level": "N5",
+    "category": "phrases",
+    "question": "Uydan chiqayotganda aytiladigan 「 いってきます 」 nimani bildiradi?",
+    "reading": "Itte kimasu",
+    "options": ["Men ketdim, tezda qaytaman", "Xush kelibsiz", "Xayrli tun", "Yaxshi dam oling"],
+    "correct_index": 0,
+    "explanation": "いってきます (itte kimasu) — uydan chiqayotgan odam aytadi; uydagilar いってらっしゃい deb javob beradi."
+  },
+  {
+    "id": "n5_019",
+    "level": "N5",
+    "category": "phrases",
+    "question": "Uyga qaytib kirganda qaysi ibora aytiladi?",
+    "reading": "Tadaima",
+    "options": ["ただいま", "おかえりなさい", "しつれいします", "どうぞ"],
+    "correct_index": 0,
+    "explanation": "ただいま (tadaima) — 'Men keldim!' degani; uydagilar おかえりなさい (xush kelding) deydi."
+  },
+  {
+    "id": "n5_020",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 すみません 」 iborasi qaysi ma'nolarda ishlatiladi?",
+    "reading": "Sumimasen",
+    "options": ["Kechirasiz / Uzr / Kechirasiz, mumkinmi?", "Xayrli tong", "Tabriklayman", "Albatta"],
+    "correct_index": 0,
+    "explanation": "すみません (sumimasen) — kechirim so'rashda va birovni chaqirishda ('Kechirasiz...') ishlatiladi."
+  },
+  {
+    "id": "n5_021",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 おげんきですか 」 savoli nimani bildiradi?",
+    "reading": "Ogenki desu ka?",
+    "options": ["Ismingiz nima?", "Ahvolingiz yaxshimi / Sog'-salomatmisiz?", "Qayerdansiz?", "Soat necha bo'ldi?"],
+    "correct_index": 1,
+    "explanation": "おげんきですか (ogenki desu ka) — 'Ahvollaringiz yaxshimi?' degani."
+  },
+  {
+    "id": "n5_022",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 わかりません 」 nimani anglatadi?",
+    "reading": "Wakarimasen",
+    "options": ["Tushundim", "Tushunmadim / Bilmayman", "Unutdim", "Rozi emasman"],
+    "correct_index": 1,
+    "explanation": "わかります = tushunaman, わかりません (wakarimasen) = tushunmayman."
+  },
+  {
+    "id": "n5_023",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 おねがいします 」 qanday vaziyatda aytiladi?",
+    "reading": "Onegai shimasu",
+    "options": ["Iltimos qilganda", "Xayrlashganda", "Kechikib kelganda", "Uyqudan turganda"],
+    "correct_index": 0,
+    "explanation": "おねがいします (onegai shimasu) — 'Iltimos' / 'Sizdan iltimos qilaman' ma'nosida."
+  },
+  {
+    "id": "n5_024",
+    "level": "N5",
+    "category": "phrases",
+    "question": "「 だいじょうぶです 」 nimani bildiradi?",
+    "reading": "Daijoubu desu",
+    "options": ["Hammasi joyida / Zarari yo'q", "Juda yomon", "Qimmat ekan", "Vaqtim yo'q"],
+    "correct_index": 0,
+    "explanation": "だいじょうぶです (daijoubu desu) — 'Hammasi joyida', 'Muammo yo'q'."
+  },
+  {
+    "id": "n5_025",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nわたし（　）がくせいです。",
+    "reading": "Watashi wa gakusei desu.",
+    "options": ["は", "を", "に", "で"],
+    "correct_index": 0,
+    "explanation": "Gapning mavzusini ko'rsatish uchun は (wa) ishlatiladi: 'Men talabaman'."
+  },
+  {
+    "id": "n5_026",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nまいあさ コーヒー（　）のみます。",
+    "reading": "Maiasa koohii o nomimasu.",
+    "options": ["は", "が", "を", "へ"],
+    "correct_index": 2,
+    "explanation": "Harakat ob'ektini ko'rsatish uchun を (o) ishlatiladi: 'Har tong kofe ichaman'."
+  },
+  {
+    "id": "n5_027",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nまいにち 7じ（　）おきます。",
+    "reading": "Mainichi shichi-ji ni okimasu.",
+    "options": ["を", "に", "で", "と"],
+    "correct_index": 1,
+    "explanation": "Aniq vaqt nuqtasidan keyin に (ni) zarrachasi qo'yiladi: 'Soat 7 da turaman'."
+  },
+  {
+    "id": "n5_028",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nとしょかん（　）べんきょうします。",
+    "reading": "Toshokan de benkyou shimasu.",
+    "options": ["に", "で", "を", "へ"],
+    "correct_index": 1,
+    "explanation": "Harakat sodir bo'ladigan joyni ko'rsatish uchun で (de) ishlatiladi."
+  },
+  {
+    "id": "n5_029",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nバス（　）がっこうへ いきます。",
+    "reading": "Basu de gakkou e ikimasu.",
+    "options": ["を", "に", "で", "から"],
+    "correct_index": 2,
+    "explanation": "Transport vositasini bildirish uchun で (de) qo'llaniladi: 'Avtobusda boraman'."
+  },
+  {
+    "id": "n5_030",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri zarrachani qo'ying:\n\nこれ（　）わたしの ほんです。",
+    "reading": "Kore wa watashi no hon desu.",
+    "options": ["は", "を", "に", "で"],
+    "correct_index": 0,
+    "explanation": "これ (bu) gap mavzusi bo'lgani uchun は (wa) qo'yiladi: 'Bu mening kitobim'."
+  },
+  {
+    "id": "n5_031",
+    "level": "N5",
+    "category": "grammar",
+    "question": "「 いっしょに たべませんか 」 iborasi nimani bildiradi?",
+    "reading": "Issho ni tabemasen ka?",
+    "options": ["Birga yemaysizmi? (taklif)", "Birga yemaslik kerak", "Allaqachon yedik", "Yeyishni xohlayman"],
+    "correct_index": 0,
+    "explanation": "「～ませんか」 — muloyim taklif shakli: 'Birga ovqatlanmaymizmi?'."
+  },
+  {
+    "id": "n5_032",
+    "level": "N5",
+    "category": "grammar",
+    "question": "「 みずを のみたいです 」 gapining ma'nosi nima?",
+    "reading": "Mizu o nomitai desu.",
+    "options": ["Suv ichdim", "Suv ichishni xohlayman", "Suv ichmang", "Suv icha olaman"],
+    "correct_index": 1,
+    "explanation": "Fe'lning ます-asosiga ～たいです qo'shilsa, istakni bildiradi ('...moqchiman')."
+  },
+  {
+    "id": "n5_033",
+    "level": "N5",
+    "category": "grammar",
+    "question": "「 たかい 」 (baland/qimmat) sifatining o'tgan zamon shakli qaysi?",
+    "reading": "たかかったです (takakatta desu)",
+    "options": ["たかいです", "たかくないです", "たかかったです", "たかでした"],
+    "correct_index": 2,
+    "explanation": "い-sifatlarning o'tgan zamoni: oxirgi い olib tashlanib ～かったです qo'yiladi."
+  },
+  {
+    "id": "n5_034",
+    "level": "N5",
+    "category": "grammar",
+    "question": "「 いま あめが ふっています 」 gapining ma'nosi nima?",
+    "reading": "Ima ame ga futte imasu.",
+    "options": ["Kecha yomg'ir yog'di", "Hozir yomg'ir yog'yapti", "Ertaga yomg'ir yog'adi", "Yomg'ir yog'maydi"],
+    "correct_index": 1,
+    "explanation": "「～ています」 hozirgi davomli zamonni bildiradi: 'Hozir yomg'ir yog'moqda'."
+  },
+  {
+    "id": "n5_035",
+    "level": "N5",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri so'zni qo'ying:\n\nここに しゃしんを（　）ください。",
+    "reading": "Koko ni shashin o misete kudasai.",
+    "options": ["みせて", "みせる", "みせません", "みせた"],
+    "correct_index": 0,
+    "explanation": "Iltimos qilish uchun fe'lning て-shakli + ください ishlatiladi (みせてください)."
+  },
+  {
+    "id": "n5_036",
+    "level": "N5",
+    "category": "grammar",
+    "question": "「 わたしは にほんごが すきです 」 nimani anglatadi?",
+    "reading": "Watashi wa nihongo ga suki desu.",
+    "options": ["Men yapon tilini bilaman", "Menga yapon tili yoqadi", "Men yaponiyalikman", "Men yapon tilini o'rgataman"],
+    "correct_index": 1,
+    "explanation": "すきです (suki desu) 'yoqadi / yaxshi ko'raman' ma'nosida が zarrachasi bilan keladi."
+  },
+  {
+    "id": "n5_037",
+    "level": "N5",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「きのう ともだちと えいがを みました。とても おもしろかったです。」\n\nSavol: U kecha kim bilan kino ko'rdi?",
+    "reading": "Kinou tomodachi to eiga o mimashita.",
+    "options": ["Yolg'iz o'zi", "Do'sti bilan", "Oilasi bilan", "O'qituvchisi bilan"],
+    "correct_index": 1,
+    "explanation": "ともだちと = do'st bilan, えいがを みました = kino ko'rdim."
+  },
+  {
+    "id": "n5_038",
+    "level": "N5",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「わたしの へやに つくえが ひとつと いすが ふたつ あります。」\n\nSavol: Xonada nechta stul bor?",
+    "reading": "Tsukue ga hitotsu to isu ga futatsu arimasu.",
+    "options": ["1 ta", "2 ta", "3 ta", "Yo'q"],
+    "correct_index": 1,
+    "explanation": "いすが ふたつ (isu ga futatsu) — stul 2 ta bor. つくえ (stol) esa 1 ta (ひとつ)."
+  },
+  {
+    "id": "n5_039",
+    "level": "N5",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「たなかさんは まいあさ 6じに おきて、パンと コーヒーを たべます。それから 8じに かいしゃへ いきます。」\n\nSavol: Tanaka-san soat nechada ishga boradi?",
+    "reading": "Sorekara hachi-ji ni kaisha e ikimasu.",
+    "options": ["Soat 6 da", "Soat 7 da", "Soat 8 da", "Soat 9 da"],
+    "correct_index": 2,
+    "explanation": "8じに かいしゃへ いきます — soat 8 da kompaniyaga (ishga) boradi."
+  },
+  {
+    "id": "n5_040",
+    "level": "N5",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「すみません、この かばんは いくらですか。」「3,500えんです。」「ちょっと たかいですね。」\n\nSavol: Xaridor sumka haqida nima dedi?",
+    "reading": "Chotto takai desu ne.",
+    "options": ["Juda arzon ekan", "Biroz qimmat ekan", "Juda chiroyli ekan", "Buni olaman"],
+    "correct_index": 1,
+    "explanation": "ちょっと たかいですね — 'Biroz qimmat ekan-a' degan ma'noni anglatadi."
+  },
+
+  {
+    "id": "n4_001",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 けいけん 」 so'zining ma'nosi nima?",
+    "reading": "けいけん (keiken)",
+    "options": ["Reja", "Tajriba", "Imtihon", "Qiziqish"],
+    "correct_index": 1,
+    "explanation": "けいけん (keiken) — hayotiy yoki ish tajribasi."
+  },
+  {
+    "id": "n4_002",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 やくそく 」 so'zining ma'nosi nima?",
+    "reading": "やくそく (yakusoku)",
+    "options": ["Va'da / Uchrashuv", "Sovg'a", "Kechirim", "Xat"],
+    "correct_index": 0,
+    "explanation": "やくそく (yakusoku) — va'da yoki kelishilgan uchrashuv."
+  },
+  {
+    "id": "n4_003",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 じゅんび 」 so'zining ma'nosi nima?",
+    "reading": "じゅんび (junbi)",
+    "options": ["Tayyorgarlik", "Tanaffus", "Sayohat", "Shoshilish"],
+    "correct_index": 0,
+    "explanation": "じゅんび (junbi) — tayyorgarlik. じゅんびする = tayyorlanmoq."
+  },
+  {
+    "id": "n4_004",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 かならず 」 ravishining ma'nosi nima?",
+    "reading": "かならず (kanarazu)",
+    "options": ["Ehtimol", "Albatta", "Hech qachon", "Ba'zan"],
+    "correct_index": 1,
+    "explanation": "かならず (kanarazu) — albatta, shubhasiz."
+  },
+  {
+    "id": "n4_005",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 てつだいます 」 fe'lining ma'nosi nima?",
+    "reading": "てつだいます (tetsudaimasu)",
+    "options": ["Tushuntirmoq", "Yordam bermoq", "Kechikmoq", "Unutmoq"],
+    "correct_index": 1,
+    "explanation": "てつだいます (tetsudaimasu) — birovga yordam bermoq."
+  },
+  {
+    "id": "n4_006",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 ふべん（な） 」 sifatining ma'nosi nima?",
+    "reading": "ふべん (fuben)",
+    "options": ["Qulay", "Noqulay", "Xavfli", "Muhim"],
+    "correct_index": 1,
+    "explanation": "ふべん (fuben) — noqulay. Qulay esa べんり (benri)."
+  },
+  {
+    "id": "n4_007",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 まにあう 」 fe'lining ma'nosi nima?",
+    "reading": "まにあう (maniau)",
+    "options": ["Kechikmoq", "Vaqtida ulgurmoq", "Adashib qolmoq", "Kutib qolmoq"],
+    "correct_index": 1,
+    "explanation": "まにあう (maniau) — o'z vaqtida yetib kelmoq, ulgurmoq."
+  },
+  {
+    "id": "n4_008",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 おくる 」 fe'li qanday ma'noga ega?",
+    "reading": "おくる (okuru)",
+    "options": ["Yubormoq / Kuzatmoq", "Kechikmoq", "Olib kelmoq", "Sotib olmoq"],
+    "correct_index": 0,
+    "explanation": "おくる (okuru) — xat/posilka yubormoq yoki birovni kuzatib qo'ymoq."
+  },
+  {
+    "id": "n4_009",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 さいきん 」 so'zining ma'nosi nima?",
+    "reading": "さいきん (saikin)",
+    "options": ["Eng birinchi", "Yaqinda / So'nggi paytlarda", "Qadimda", "Kelajakda"],
+    "correct_index": 1,
+    "explanation": "さいきん (saikin) — yaqinda, oxirgi paytlarda."
+  },
+  {
+    "id": "n4_010",
+    "level": "N4",
+    "category": "vocabulary",
+    "question": "「 れんしゅう 」 so'zining ma'nosi nima?",
+    "reading": "れんしゅう (renshuu)",
+    "options": ["Mashq / Trening", "Dam olish", "Musobaqa", "Savol"],
+    "correct_index": 0,
+    "explanation": "れんしゅう (renshuu) — mashq qilish, takrorlash."
+  },
+  {
+    "id": "n4_011",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 おさきに しつれいします 」 iborasi qachon aytiladi?",
+    "reading": "Osaki ni shitsurei shimasu",
+    "options": ["Ishdan hamkasblardan oldin ketayotganda", "Yangi uyga ko'chganda", "Do'stni tug'ilgan kuni bilan tabriklaganda", "Taom buyurtma qilganda"],
+    "correct_index": 0,
+    "explanation": "おさきに しつれいします — 'Sizlardan oldin ketganim uchun uzr' (ishxona odobi)."
+  },
+  {
+    "id": "n4_012",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 おつかれさまでした 」 nimani bildiradi?",
+    "reading": "Otsukaresama deshita",
+    "options": ["Yaxshi ishladingiz / Charchamang (mehnat uchun rahmat)", "Yaxshi uxlang", "Kechirasiz, bandman", "Tezroq keling"],
+    "correct_index": 0,
+    "explanation": "おつかれさまでした — ish yoki mashg'ulot tugaganda hamkasblarga aytiladigan minnatdorchilik."
+  },
+  {
+    "id": "n4_013",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 ちょっと まって ください 」 nimani bildiradi?",
+    "reading": "Chotto matte kudasai",
+    "options": ["Iltimos, biroz kuting", "Tezroq yuring", "Bu yerga keling", "Menga yordam bering"],
+    "correct_index": 0,
+    "explanation": "ちょっと まって ください (chotto matte kudasai) — 'Biroz kutib turing, iltimos'."
+  },
+  {
+    "id": "n4_014",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 もう いちど いって ください 」 so'rovi nimani bildiradi?",
+    "reading": "Mou ichido itte kudasai",
+    "options": ["Iltimos, yana bir marta ayting", "Iltimos, sekinroq yozing", "Buni o'qing", "Yana bitta bering"],
+    "correct_index": 0,
+    "explanation": "もう いちど (yana bir marta) + いって ください (ayting) = 'Yana bir bor takrorlang'."
+  },
+  {
+    "id": "n4_015",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 きを つけて ください 」 iborasi nimani bildiradi?",
+    "reading": "Ki o tsukete kudasai",
+    "options": ["Ehtiyot bo'ling", "Xursand bo'ling", "Tinchlaning", "Shoshiling"],
+    "correct_index": 0,
+    "explanation": "きを つけて ください (ki o tsukete kudasai) — 'Ehtiyot bo'ling / O'zingizni asrang'."
+  },
+  {
+    "id": "n4_016",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 おだいじに 」 iborasi kimga aytiladi?",
+    "reading": "Odaiji ni",
+    "options": ["Betob bo'lib qolgan odamga ('Tezroq tuzaling')", "Sayohatga ketayotganga", "Imtihondan o'tganga", "Yangi ish boshlaganga"],
+    "correct_index": 0,
+    "explanation": "おだいじに (odaiji ni) — kasal odamga 'Sog'ayib keting / O'zingizni asrang' ma'nosida aytiladi."
+  },
+  {
+    "id": "n4_017",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 おめでとうございます 」 qaysi vaziyatda ishlatiladi?",
+    "reading": "Omedetou gozaimasu",
+    "options": ["Tabriklaganda ('Tabriklayman!')", "Kechirim so'raganda", "Rad javob berganda", "Yo'l so'raganda"],
+    "correct_index": 0,
+    "explanation": "おめでとうございます — bayram, tug'ilgan kun yoki muvaffaqiyat bilan tabriklash iborasi."
+  },
+  {
+    "id": "n4_018",
+    "level": "N4",
+    "category": "phrases",
+    "question": "「 ざんねんですね 」 iborasi nimani bildiradi?",
+    "reading": "Zannen desu ne",
+    "options": ["Afsuski / Achinarli ekan", "Juda ajoyib ekan", "Qiziqarli ekan", "To'g'ri aytdingiz"],
+    "correct_index": 0,
+    "explanation": "ざんねんですね (zannen desu ne) — biror narsadan afsuslanishni bildiradi."
+  },
+  {
+    "id": "n4_019",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 にほんの りょうりを たべてみたいです 」 nimani bildiradi?",
+    "reading": "Nihon no ryouri o tabete mitai desu.",
+    "options": ["Yapon taomini yeb ko'rmoqchiman", "Yapon taomini yeb bo'ldim", "Yapon taomini pishira olaman", "Yapon taomini yemasligim kerak"],
+    "correct_index": 0,
+    "explanation": "「～てみる」 — biror ishni 'qilib ko'rmoq / sinab ko'rmoq' ma'nosini beradi."
+  },
+  {
+    "id": "n4_020",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 パスポートを わすれてしまいました 」 nimani bildiradi?",
+    "reading": "Pasupooto o wasurete shimaimashita.",
+    "options": ["Pasportimni olib keldim", "Afsuski, pasportimni unutib qo'ydim", "Pasportni unutmasligim kerak", "Pasportni unutishim mumkin"],
+    "correct_index": 1,
+    "explanation": "「～てしまう」 — harakatning tugallanganini yoki afsuslanishni bildiradi."
+  },
+  {
+    "id": "n4_021",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 くすりを のまなければなりません 」 nimani bildiradi?",
+    "reading": "Kusuri o nomanakereba narimasen.",
+    "options": ["Dori ichish shart emas", "Dori ichishim kerak (majburman)", "Dori ichmoqchiman", "Dori icha olmayman"],
+    "correct_index": 1,
+    "explanation": "「～なければなりません」 — majburiyatni bildiradi ('...sh kerak')."
+  },
+  {
+    "id": "n4_022",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 あしたは こなくてもいいです 」 nimani bildiradi?",
+    "reading": "Ashita wa konakute mo ii desu.",
+    "options": ["Ertaga albatta keling", "Ertaga kelmasangiz ham bo'ladi", "Ertaga kela olmaysiz", "Ertaga kelishingiz kerak"],
+    "correct_index": 1,
+    "explanation": "「～なくてもいいです」 — '...masa ham bo'ladi / shart emas' ma'nosini beradi."
+  },
+  {
+    "id": "n4_023",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 おんがくを ききながら べんきょうします 」 nimani bildiradi?",
+    "reading": "Ongaku o kikinagara benkyou shimasu.",
+    "options": ["Musiqa tinglagandan keyin o'qiyman", "Musiqa tinglab turib dars qilaman", "Musiqa tinglash o'rniga o'qiyman", "Musiqa tinglaganim uchun o'qiyman"],
+    "correct_index": 1,
+    "explanation": "「～ながら」 — ikki ishni bir vaqtning o'zida qilishni bildiradi ('...b turib')."
+  },
+  {
+    "id": "n4_024",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 ひらがなを かくことが できますか 」 nimani so'rayapti?",
+    "reading": "Hiragana o kaku koto ga dekimasu ka?",
+    "options": ["Hiragana yozishni xohlaysizmi?", "Hiragana yoza olasizmi?", "Hiragana yozdingizmi?", "Hiragana yozish qiyinmi?"],
+    "correct_index": 1,
+    "explanation": "「Lug'at shakli + ことができます」 — qobiliyatni bildiradi ('...a olmoq')."
+  },
+  {
+    "id": "n4_025",
+    "level": "N4",
+    "category": "grammar",
+    "question": "Bo'sh joyga to'g'ri shaklni qo'ying:\n\nあした あめが（　）とおもいます。",
+    "reading": "Ashita ame ga furu to omoimasu.",
+    "options": ["ふって", "ふる", "ふります", "ふり"],
+    "correct_index": 1,
+    "explanation": "「～とおもいます」 (...deb o'ylayman) dan oldin oddiy shakl (ふる) keladi."
+  },
+  {
+    "id": "n4_026",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 この ケーキは おいしそうです 」 nimani bildiradi?",
+    "reading": "Kono keeki wa oishisou desu.",
+    "options": ["Bu tort mazali ko'rinadi", "Bu tort mazali ekan (eshitdim)", "Bu tort juda shirin", "Bu tortni yedim"],
+    "correct_index": 0,
+    "explanation": "Sifat (い siz) + そうです — ko'rinishidan shunday tuyulishini bildiradi."
+  },
+  {
+    "id": "n4_027",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 にほんへ きたばかりです 」 nimani bildiradi?",
+    "reading": "Nihon e kita bakari desu.",
+    "options": ["Yaponiyaga kelganimga ko'p bo'ldi", "Yaponiyaga endigina keldim", "Yaponiyaga kelmoqchiman", "Yaponiyaga tez-tez kelaman"],
+    "correct_index": 1,
+    "explanation": "「O'tgan zamon (た-shakl) + ばかり」 — biror ish yaqindagina bo'lganini bildiradi."
+  },
+  {
+    "id": "n4_028",
+    "level": "N4",
+    "category": "grammar",
+    "question": "「 じかんが あれば、えいがを みに いきます 」 nimani bildiradi?",
+    "reading": "Jikan ga areba, eiga o mi ni ikimasu.",
+    "options": ["Vaqtim bo'lsa, kino ko'rgani boraman", "Vaqtim bo'lgani uchun bormadim", "Vaqtim yo'q bo'lsa ham boraman", "Kino ko'rgani borganimda vaqtim bor edi"],
+    "correct_index": 0,
+    "explanation": "「～ば」 — shart mayli ('agar ... bo'lsa'). あれば = agar bo'lsa."
+  },
+  {
+    "id": "n4_029",
+    "level": "N4",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「きょうは テストが あるのに、ぜんぜん べんきょうしませんでした。だから、とても しんぱいです。」\n\nSavol: Nega u xavotir olyapti?",
+    "reading": "Kyou wa tesuto ga aru noni, zenzen benkyou shimasen deshita.",
+    "options": ["Test bekor qilingani uchun", "Test borligiga qaramay umuman o'qimagani uchun", "Juda ko'p o'qigani uchun", "Kasalligi uchun"],
+    "correct_index": 1,
+    "explanation": "「～のに」 (...ga qaramay) va ぜんぜん べんきょうしませんでした (umuman o'qimadim)."
+  },
+  {
+    "id": "n4_030",
+    "level": "N4",
+    "category": "reading",
+    "question": "Matnni o'qing va savolga javob bering:\n\n「やまださんは まいにち にほんごを れんしゅうしているので、とても じょうずに なりました。」\n\nSavol: Yamada-san nima uchun yapon tilida yaxshi gapiradigan bo'ldi?",
+    "reading": "Mainichi nihongo o renshuu shite iru node, jouzu ni narimashita.",
+    "options": ["Yaponiyada tug'ilgani uchun", "Har kuni mashq qilayotgani uchun", "O'qituvchi bo'lgani uchun", "Yapon do'sti ko'pligi uchun"],
+    "correct_index": 1,
+    "explanation": "まいにち れんしゅうしているので — har kuni mashq qilayotgani sababli."
+  },
+
+  {
+    "id": "n3_001",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 ざんねん（な） 」 so'zining ma'nosi nima?",
+    "reading": "ざんねん (zannen)",
+    "options": ["Afsuski / Achinarli", "Xursand", "Hayratlanarli", "Xavfsiz"],
+    "correct_index": 0,
+    "explanation": "ざんねん (zannen) — afsus, achinarli."
+  },
+  {
+    "id": "n3_002",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 せきにん 」 so'zining ma'nosi nima?",
+    "reading": "せきにん (sekinin)",
+    "options": ["Mas'uliyat", "Huquq", "Erkinlik", "Imkoniyat"],
+    "correct_index": 0,
+    "explanation": "せきにん (sekinin) — mas'uliyat, javobgarlik."
+  },
+  {
+    "id": "n3_003",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 きゅうに 」 ravishining ma'nosi nima?",
+    "reading": "きゅうに (kyuu ni)",
+    "options": ["Sekin-asta", "To'satdan / Birdan", "Doimo", "Alohida"],
+    "correct_index": 1,
+    "explanation": "きゅうに (kyuu ni) — birdan, kutilmaganda."
+  },
+  {
+    "id": "n3_004",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 しょうかいする 」 fe'lining ma'nosi nima?",
+    "reading": "しょうかいする (shoukai suru)",
+    "options": ["Tanishtirmoq", "Taklif qilmoq", "Tashakkur aytmoq", "Rad etmoq"],
+    "correct_index": 0,
+    "explanation": "しょうかいする (shoukai suru) — kimnidir yoki nimanidir tanishtirmoq."
+  },
+  {
+    "id": "n3_005",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 たしかめる 」 fe'lining ma'nosi nima?",
+    "reading": "たしかめる (tashikameru)",
+    "options": ["Taxmin qilmoq", "Tekshirib aniqlamoq", "Bekor qilmoq", "O'zgartirmoq"],
+    "correct_index": 1,
+    "explanation": "たしかめる (tashikameru) — tekshirib ishonch hosil qilmoq."
+  },
+  {
+    "id": "n3_006",
+    "level": "N3",
+    "category": "vocabulary",
+    "question": "「 けっか 」 so'zining ma'nosi nima?",
+    "reading": "けっか (kekka)",
+    "options": ["Sabab", "Natija", "Jarayon", "Maqsad"],
+    "correct_index": 1,
+    "explanation": "けっか (kekka) — natija, oqibat."
+  },
+  {
+    "id": "n3_007",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 かんけい ありません 」 iborasi nimani bildiradi?",
+    "reading": "Kankei arimasen",
+    "options": ["Aloqasi yo'q / Daxli yo'q", "Juda muhim", "Aloqa qiling", "Rahmat aytaman"],
+    "correct_index": 0,
+    "explanation": "かんけい (aloqa/daxl) + ありません (yo'q) = 'Buning aloqasi yo'q'."
+  },
+  {
+    "id": "n3_008",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 れんらくします 」 fe'lining ma'nosi nima?",
+    "reading": "Renraku shimasu",
+    "options": ["Aloqaga chiqaman / Xabar beraman", "Mashq qilaman", "Hisoblayman", "Ro'yxatdan o'taman"],
+    "correct_index": 0,
+    "explanation": "れんらくします (renraku shimasu) — bog'lanmoq, xabar bermoq."
+  },
+  {
+    "id": "n3_009",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 そうだんしても いいですか 」 savoli nimani bildiradi?",
+    "reading": "Soudan shite mo ii desu ka?",
+    "options": ["Maslahatlashsam maylimi?", "Va'da bersam maylimi?", "Ketsam maylimi?", "Tekshirsam maylimi?"],
+    "correct_index": 0,
+    "explanation": "そうだん (maslahat/kengash) + してもいいですか = 'Maslahatlashsak bo'ladimi?'."
+  },
+  {
+    "id": "n3_010",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 きに しないで ください 」 iborasi nimani bildiradi?",
+    "reading": "Ki ni shinaide kudasai",
+    "options": ["Xavotir olmang / E'tibor bermang", "Tezroq hal qiling", "Qaytib keling", "Unutmang"],
+    "correct_index": 0,
+    "explanation": "きに しないで ください — 'Ko'nglingizga olmang / Xavotirlanmang'."
+  },
+  {
+    "id": "n3_011",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 ていねいに せつめいして ください 」 nimani so'rayapti?",
+    "reading": "Teinei ni setsumei shite kudasai",
+    "options": ["Batafsil va muloyim tushuntirib bering", "Qisqacha yozib bering", "Tezroq o'qing", "Yordam bermang"],
+    "correct_index": 0,
+    "explanation": "ていねいに (puxta/muloyim) + せつめいする (tushuntirmoq)."
+  },
+  {
+    "id": "n3_012",
+    "level": "N3",
+    "category": "phrases",
+    "question": "「 もちろんです 」 javobi nimani bildiradi?",
+    "reading": "Mochiron desu",
+    "options": ["Albatta / Shubhasiz", "Aslo yo'q", "Bilmayman", "Keyinroq"],
+    "correct_index": 0,
+    "explanation": "もちろんです (mochiron desu) — 'Albatta, gap bo'lishi mumkin emas!'."
+  },
+  {
+    "id": "n3_013",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 せんせいの おかげで ごうかくできました 」 nimani bildiradi?",
+    "reading": "Sensei no okage de goukaku dekimashita.",
+    "options": ["O'qituvchining sharofati bilan o'ta oldim", "O'qituvchining aybi bilan yiqildim", "O'qituvchiga qaramay o'tdim", "O'qituvchi o'rniga imtihon topshirdim"],
+    "correct_index": 0,
+    "explanation": "「～おかげで」 ijobiy natija uchun 'sharofati bilan / tufayli' ma'nosida ishlatiladi."
+  },
+  {
+    "id": "n3_014",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 あめの せいで しあいが ちゅうしに なった 」 nimani bildiradi?",
+    "reading": "Ame no sei de shiai ga chuushi ni natta.",
+    "options": ["Yomg'ir sharofati bilan o'yin bo'ldi", "Yomg'ir dastidan o'yin bekor bo'ldi", "Yomg'ir yog'sa ham o'yin bo'ldi", "Yomg'ir yog'ishidan oldin o'yin tugadi"],
+    "correct_index": 1,
+    "explanation": "「～せいで」 salbiy natija sababini bildiradi ('...ning dastidan / sababli')."
+  },
+  {
+    "id": "n3_015",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 まいにち うんどうする ことに しました 」 nimani bildiradi?",
+    "reading": "Mainichi undou suru koto ni shimashita.",
+    "options": ["Har kuni sport bilan shug'ullanishga qaror qildim", "Har kuni sport bilan shug'ullanishimga to'g'ri keldi", "Sport bilan shug'ullanmay qo'ydim", "Sport bilan shug'ullana boshladim"],
+    "correct_index": 0,
+    "explanation": "「～ことにする」 — shaxsiy qaror qabul qilishni bildiradi ('...shga qaror qildim')."
+  },
+  {
+    "id": "n3_016",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 やっと にほんごが はなせる ように なりました 」 nimani bildiradi?",
+    "reading": "Yatto nihongo ga hanaseru you ni narimashita.",
+    "options": ["Nihoyat yaponcha gapira oladigan bo'ldim", "Yaponcha gapirmaslikka harakat qilyapman", "Yaponcha gapirishga qaror qildim", "Yaponcha gapirgandek ko'rinaman"],
+    "correct_index": 0,
+    "explanation": "「～ようになる」 — oldin qila olmagan holatdan qila oladigan holatga o'tishni bildiradi."
+  },
+  {
+    "id": "n3_017",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 あつい うちに たべて ください 」 nimani bildiradi?",
+    "reading": "Atsui uchi ni tabete kudasai.",
+    "options": ["Sovuganidan keyin yeng", "Issiqligida (sovumasdan) yeng", "Issiq bo'lsa ham yeng", "Uyda yeng"],
+    "correct_index": 1,
+    "explanation": "「～うちに」 — biror holat o'zgarib qolmasidan oldin ('...ligida') ma'nosini beradi."
+  },
+  {
+    "id": "n3_018",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 だいじな やくそくなので、やすむ わけにはいかない 」 nimani bildiradi?",
+    "reading": "Daiji na yakusoku na node, yasumu wake ni wa ikanai.",
+    "options": ["Dam olsam ham bo'ladi", "Muhim va'da bo'lgani uchun dam olishim mumkin emas", "Dam olishga majburman", "Dam olishni istayman"],
+    "correct_index": 1,
+    "explanation": "「～わけにはいかない」 — axloqiy yoki ijtimoiy sabab tufayli '...ib bo'lmaydi' degani."
+  },
+  {
+    "id": "n3_019",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 かれは きょう くる はずです 」 nimani bildiradi?",
+    "reading": "Kare wa kyou kuru hazu desu.",
+    "options": ["U bugun kelishi kerak (kutilmoqda)", "U bugun kelmaydi", "U bugun kelishni xohlaydi", "U bugun kelgan ekan"],
+    "correct_index": 0,
+    "explanation": "「～はずです」 — mantiqiy asosga ko'ra ishonch yoki kutish ('...shi kerak')."
+  },
+  {
+    "id": "n3_020",
+    "level": "N3",
+    "category": "grammar",
+    "question": "「 この しゅくだいは やれば やるほど おもしろい 」 nimani bildiradi?",
+    "reading": "Kono shukudai wa yareba yaru hodo omoshiroi.",
+    "options": ["Bu uy vazifasi qancha ko'p qilinsa, shuncha qiziqarli", "Bu uy vazifasini qilmaslik kerak", "Bu uy vazifasi juda oson", "Qilgan sari qiyinlashadi"],
+    "correct_index": 0,
+    "explanation": "「～ば～ほど」 — 'qancha ko'p ..., shuncha ...' tuzilmasi."
+  }
+]
