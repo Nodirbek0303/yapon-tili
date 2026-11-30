@@ -1,0 +1,16 @@
+[Unit]
+Description=Yapon tili Test Telegram Boti (@yapon_test_bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/yapon-test-bot
+EnvironmentFile=/opt/yapon-test-bot/.env
+ExecStart=/opt/yapon-test-bot/.venv/bin/python -m bot.main
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
