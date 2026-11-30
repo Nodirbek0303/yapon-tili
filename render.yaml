@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: yapon-test-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m bot.main
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: DATABASE_PATH
+        value: data/bot.db
+      - key: PYTHON_VERSION
+        value: 3.12.8
